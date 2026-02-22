@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillUp Service Blueprint</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2D9CDB;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .blueprint {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .blueprint-table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 1400px;
+        }
+
+        .blueprint-row {
+            border-bottom: 2px solid #333;
+        }
+
+        .section-header {
+            background: #2D9CDB;
+            color: white;
+            padding: 15px;
+            font-weight: bold;
+            font-size: 16px;
+            text-align: left;
+            width: 200px;
+            vertical-align: top;
+        }
+
+        .phase {
+            padding: 15px;
+            vertical-align: top;
+            border-right: 1px solid #ddd;
+            min-width: 200px;
+        }
+
+        .phase:last-child {
+            border-right: none;
+        }
+
+        /* Different colors for different layers */
+        .physical-evidence {
+            background: #E3F2FD;
+        }
+
+        .customer-actions {
+            background: #FFF9C4;
+        }
+
+        .frontstage {
+            background: #C8E6C9;
+        }
+
+        .backstage {
+            background: #FFE0B2;
+        }
+
+        .support {
+            background: #F3E5F5;
+        }
+
+        .phase h4 {
+            color: #2D9CDB;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .phase ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .phase li {
+            margin-bottom: 8px;
+            padding-left: 20px;
+            position: relative;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+
+        .phase li:before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: #2D9CDB;
+            font-weight: bold;
+        }
+
+        .line-of-interaction {
+            border-top: 3px dashed #FF6B6B;
+            position: relative;
+        }
+
+        .line-of-visibility {
+            border-top: 3px dashed #4ECDC4;
+        }
+
+        .line-of-internal {
+            border-top: 3px dashed #95A5A6;
+        }
+
+        .legend {
+            margin-top: 30px;
+            padding: 20px;
+            background: #f9f9f9;
+            border-radius: 8px;
+        }
+
+        .legend h3 {
+            color: #2D9CDB;
+            margin-bottom: 15px;
+        }
+
+        .legend-item {
+            display: inline-block;
+            margin-right: 30px;
+            margin-bottom: 10px;
+        }
+
+        .legend-line {
+            display: inline-block;
+            width: 50px;
+            height: 3px;
+            vertical-align: middle;
+            margin-right: 10px;
+        }
+
+        .interaction-line {
+            border-top: 3px dashed #FF6B6B;
+        }
+
+        .visibility-line {
+            border-top: 3px dashed #4ECDC4;
+        }
+
+        .internal-line {
+            border-top: 3px dashed #95A5A6;
+        }
+
+        @media (max-width: 1200px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .phase {
+                min-width: 180px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SkillUp Service Blueprint</h1>
+        <p class="subtitle">End-to-End User Journey Through the Learning Platform</p>
+
+        <div class="blueprint">
+            <table class="blueprint-table">
+                <!-- Physical Evidence Row -->
+                <tr class="blueprint-row">
+                    <td class="section-header">PHYSICAL EVIDENCE<br><small>What users see/interact with</small></td>
+                    <td class="phase physical-evidence">
+                        <h4>Discovery</h4>
+                        <ul>
+                            <li>Landing page design</li>
+                            <li>Social media ads</li>
+                            <li>Marketing materials</li>
+                            <li>Success stories</li>
+                            <li>Course previews</li>
+                        </ul>
+                    </td>
+                    <td class="phase physical-evidence">
+                        <h4>Sign Up</h4>
+                        <ul>
+                            <li>Registration form</li>
+                            <li>Welcome email</li>
+                            <li>Onboarding screens</li>
+                            <li>Skill assessment quiz</li>
+                            <li>Dashboard preview</li>
+                        </ul>
+                    </td>
+                    <td class="phase physical-evidence">
+                        <h4>Learning</h4>
+                        <ul>
+                            <li>Course interface</li>
+                            <li>Video player</li>
+                            <li>Progress bars</li>
+                            <li>Quiz interface</li>
+                            <li>Practice exercises</li>
+                            <li>Code editor</li>
+                            <li>Certificates</li>
+                        </ul>
+                    </td>
+                    <td class="phase physical-evidence">
+                        <h4>Practice</h4>
+                        <ul>
+                            <li>Project briefs</li>
+                            <li>Design templates</li>
+                            <li>Coding challenges</li>
+                            <li>Feedback forms</li>
+                            <li>Portfolio builder</li>
+                        </ul>
+                    </td>
+                    <td class="phase physical-evidence">
+                        <h4>Career Support</h4>
+                        <ul>
+                            <li>Resume templates</li>
+                            <li>Job board</li>
+                            <li>Interview prep materials</li>
+                            <li>Portfolio reviews</li>
+                            <li>Success certificates</li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <!-- Customer Actions Row -->
+                <tr class="blueprint-row line-of-interaction">
+                    <td class="section-header">CUSTOMER ACTIONS<br><small>What users do</small></td>
+                    <td class="phase customer-actions">
+                        <h4>Discovery</h4>
+                        <ul>
+                            <li>Searches for online courses</li>
+                            <li>Visits SkillUp website</li>
+                            <li>Explores course catalog</li>
+                            <li>Reads reviews/testimonials</li>
+                            <li>Compares with competitors</li>
+                        </ul>
+                    </td>
+                    <td class="phase customer-actions">
+                        <h4>Sign Up</h4>
+                        <ul>
+                            <li>Creates account</li>
+                            <li>Completes profile</li>
+                            <li>Takes skill assessment</li>
+                            <li>Selects learning track</li>
+                            <li>Sets goals</li>
+                        </ul>
+                    </td>
+                    <td class="phase customer-actions">
+                        <h4>Learning</h4>
+                        <ul>
+                            <li>Watches video lessons</li>
+                            <li>Takes notes</li>
+                            <li>Completes quizzes</li>
+                            <li>Asks questions in forum</li>
+                            <li>Downloads resources</li>
+                            <li>Tracks progress</li>
+                        </ul>
+                    </td>
+                    <td class="phase customer-actions">
+                        <h4>Practice</h4>
+                        <ul>
+                            <li>Works on projects</li>
+                            <li>Submits assignments</li>
+                            <li>Requests feedback</li>
+                            <li>Builds portfolio</li>
+                            <li>Shares work in community</li>
+                        </ul>
+                    </td>
+                    <td class="phase customer-actions">
+                        <h4>Career Support</h4>
+                        <ul>
+                            <li>Updates resume</li>
+                            <li>Applies to jobs</li>
+                            <li>Practices interviews</li>
+                            <li>Gets portfolio reviewed</li>
+                            <li>Shares success story</li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <!-- Frontstage Actions Row -->
+                <tr class="blueprint-row line-of-visibility">
+                    <td class="section-header">FRONTSTAGE ACTIONS<br><small>Visible to users</small></td>
+                    <td class="phase frontstage">
+                        <h4>Discovery</h4>
+                        <ul>
+                            <li>Display course catalog</li>
+                            <li>Show pricing options</li>
+                            <li>Provide free trial access</li>
+                            <li>Live chat support</li>
+                            <li>FAQ responses</li>
+                        </ul>
+                    </td>
+                    <td class="phase frontstage">
+                        <h4>Sign Up</h4>
+                        <ul>
+                            <li>Account creation</li>
+                            <li>Send welcome email</li>
+                            <li>Administer assessment</li>
+                            <li>Generate learning path</li>
+                            <li>Set up dashboard</li>
+                        </ul>
+                    </td>
+                    <td class="phase frontstage">
+                        <h4>Learning</h4>
+                        <ul>
+                            <li>Stream video content</li>
+                            <li>Display interactive exercises</li>
+                            <li>Grade quizzes instantly</li>
+                            <li>Answer forum questions</li>
+                            <li>Send progress notifications</li>
+                            <li>Issue certificates</li>
+                        </ul>
+                    </td>
+                    <td class="phase frontstage">
+                        <h4>Practice</h4>
+                        <ul>
+                            <li>Provide project templates</li>
+                            <li>Review submissions</li>
+                            <li>Give personalized feedback</li>
+                            <li>Facilitate peer reviews</li>
+                            <li>Showcase best work</li>
+                        </ul>
+                    </td>
+                    <td class="phase frontstage">
+                        <h4>Career Support</h4>
+                        <ul>
+                            <li>Provide job listings</li>
+                            <li>Conduct mock interviews</li>
+                            <li>Review portfolios</li>
+                            <li>Connect with mentors</li>
+                            <li>Offer career guidance</li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <!-- Backstage Actions Row -->
+                <tr class="blueprint-row line-of-internal">
+                    <td class="section-header">BACKSTAGE ACTIONS<br><small>Invisible to users</small></td>
+                    <td class="phase backstage">
+                        <h4>Discovery</h4>
+                        <ul>
+                            <li>Track visitor analytics</li>
+                            <li>A/B test landing pages</li>
+                            <li>Optimize SEO/ads</li>
+                            <li>Collect lead data</li>
+                            <li>Score lead quality</li>
+                        </ul>
+                    </td>
+                    <td class="phase backstage">
+                        <h4>Sign Up</h4>
+                        <ul>
+                            <li>Verify user identity</li>
+                            <li>Process payments</li>
+                            <li>Assign user ID</li>
+                            <li>Analyze assessment results</li>
+                            <li>Create custom curriculum</li>
+                        </ul>
+                    </td>
+                    <td class="phase backstage">
+                        <h4>Learning</h4>
+                        <ul>
+                            <li>Monitor engagement metrics</li>
+                            <li>Track completion rates</li>
+                            <li>Identify struggling students</li>
+                            <li>Trigger intervention emails</li>
+                            <li>Update content based on feedback</li>
+                            <li>Moderate forum posts</li>
+                        </ul>
+                    </td>
+                    <td class="phase backstage">
+                        <h4>Practice</h4>
+                        <ul>
+                            <li>Assign projects to reviewers</li>
+                            <li>Quality check feedback</li>
+                            <li>Track project completion</li>
+                            <li>Identify mentor availability</li>
+                            <li>Curate portfolio examples</li>
+                        </ul>
+                    </td>
+                    <td class="phase backstage">
+                        <h4>Career Support</h4>
+                        <ul>
+                            <li>Partner with companies</li>
+                            <li>Vet job postings</li>
+                            <li>Match students to roles</li>
+                            <li>Track hiring outcomes</li>
+                            <li>Gather employer feedback</li>
+                        </ul>
+                    </td>
+                </tr>
+
+                <!-- Support Processes Row -->
+                <tr class="blueprint-row">
+                    <td class="section-header">SUPPORT PROCESSES<br><small>Enabling infrastructure</small></td>
+                    <td class="phase support">
+                        <h4>Discovery</h4>
+                        <ul>
+                            <li>Web hosting infrastructure</li>
+                            <li>CDN for fast loading</li>
+                            <li>Marketing automation</li>
+                            <li>CRM system</li>
+                            <li>Analytics platform</li>
+                        </ul>
+                    </td>
+                    <td class="phase support">
+                        <h4>Sign Up</h4>
+                        <ul>
+                            <li>Authentication system</li>
+                            <li>Payment gateway</li>
+                            <li>Email service provider</li>
+                            <li>Database management</li>
+                            <li>AI recommendation engine</li>
+                        </ul>
+                    </td>
+                    <td class="phase support">
+                        <h4>Learning</h4>
+                        <ul>
+                            <li>Video hosting (Vimeo/AWS)</li>
+                            <li>LMS platform</li>
+                            <li>Quiz engine</li>
+                            <li>Discussion forum software</li>
+                            <li>Progress tracking system</li>
+                            <li>Notification service</li>
+                        </ul>
+                    </td>
+                    <td class="phase support">
+                        <h4>Practice</h4>
+                        <ul>
+                            <li>File storage (AWS S3)</li>
+                            <li>Code execution sandbox</li>
+                            <li>Design tool integrations</li>
+                            <li>Feedback management system</li>
+                            <li>Portfolio hosting</li>
+                        </ul>
+                    </td>
+                    <td class="phase support">
+                        <h4>Career Support</h4>
+                        <ul>
+                            <li>Job board API</li>
+                            <li>ATS integration</li>
+                            <li>Video interview platform</li>
+                            <li>Document generation</li>
+                            <li>Employer partnership CRM</li>
+                        </ul>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="legend">
+            <h3>Service Blueprint Legend</h3>
+            <div class="legend-item">
+                <span class="legend-line interaction-line"></span>
+                <strong>Line of Interaction:</strong> Separates customer actions from frontstage
+            </div>
+            <div class="legend-item">
+                <span class="legend-line visibility-line"></span>
+                <strong>Line of Visibility:</strong> Separates frontstage from backstage
+            </div>
+            <div class="legend-item">
+                <span class="legend-line internal-line"></span>
+                <strong>Line of Internal Interaction:</strong> Separates backstage from support processes
+            </div>
+        </div>
+
+        <div style="margin-top: 30px; padding: 20px; background: #E3F2FD; border-radius: 8px;">
+            <h3 style="color: #2D9CDB; margin-bottom: 15px;">Key Touchpoints & Pain Points</h3>
+            
+            <div style="margin-bottom: 20px;">
+                <h4 style="color: #333; margin-bottom: 10px;">🔴 Critical Pain Points to Address:</h4>
+                <ul style="line-height: 1.8;">
+                    <li><strong>Onboarding:</strong> Users feel overwhelmed without clear pathway - Solution: Personalized assessment-based curriculum</li>
+                    <li><strong>Learning:</strong> Motivation drops when progress feels slow - Solution: Gamification, badges, daily streaks</li>
+                    <li><strong>Practice:</strong> No feedback on projects causes uncertainty - Solution: Mentor reviews + AI-assisted feedback</li>
+                    <li><strong>Career:</strong> Portfolio quality doubts prevent job applications - Solution: Professional portfolio reviews before applying</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 style="color: #333; margin-bottom: 10px;">✅ Moments of Delight Opportunities:</h4>
+                <ul style="line-height: 1.8;">
+                    <li><strong>First Lesson Completion:</strong> Celebration animation + "You're on your way!" message</li>
+                    <li><strong>7-Day Streak:</strong> Special badge + encouraging email from mentor</li>
+                    <li><strong>First Portfolio Project:</strong> Showcase in community + expert feedback</li>
+                    <li><strong>Job Application Ready:</strong> "You're ready!" notification + career counselor call</li>
+                    <li><strong>First Interview:</strong> Surprise interview prep session offer</li>
+                    <li><strong>Job Offer:</strong> Celebration on platform + feature in success stories</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
