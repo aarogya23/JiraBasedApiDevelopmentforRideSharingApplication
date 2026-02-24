@@ -1,10 +1,10 @@
 package com.RideSharing.model;
+
 import jakarta.persistence.*;
 import lombok.*;
 
 @Entity
-@Getter
-@Setter
+@Data
 @NoArgsConstructor
 @AllArgsConstructor
 @Builder
@@ -16,7 +16,8 @@ public class User {
     private Long id;
 
     @Column(unique = true, nullable = false)
-    private String phone;
+    private String username;
 
-    private boolean verified;
+    @Column(nullable = false)
+    private String password;
 }
